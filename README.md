@@ -4,7 +4,7 @@
 
 ### One identical prompt, multiple AI models — raw outputs, side by side.
 
-[![Live Gallery](https://img.shields.io/badge/Live_Gallery-Browse_Results-2088FF?style=flat-square&logo=githubpages&logoColor=white)](https://yourzara.github.io/Same-Prompt-Experiment/)
+[![Live Gallery](https://img.shields.io/badge/Live_Gallery-Browse_Results-2088FF?style=flat-square&logo=githubpages&logoColor=white)](https://prompt.myzara.us.ci/)
 [![Outputs](https://img.shields.io/badge/Model_Output-Unmodified,_As_Produced-00E676?style=flat-square)](#results)
 [![Method](https://img.shields.io/badge/Method-Identical_Prompt_Per_Round-9146FF?style=flat-square)](#method)
 
@@ -24,7 +24,7 @@ The prompt *theme* is only payload — what is actually being compared is how ea
 
 So far it covers two rounds: a **greeting-page task** (Round 1) and a **story-driven festival-page task** (Round 2). Both remain in the repo as named rounds so the historical record stays intact.
 
-🌐 **Live gallery:** <https://yourzara.github.io/Same-Prompt-Experiment/>
+🌐 **Live gallery:** <https://prompt.myzara.us.ci/>
 
 ---
 
@@ -158,7 +158,7 @@ quality verdict. Judge quality by opening the pages.
 
 **Online — no download needed:**
 
-> Open the live gallery: <https://yourzara.github.io/Same-Prompt-Experiment/>
+> Open the live gallery: <https://prompt.myzara.us.ci/>
 > (GitHub Pages, rebuilt automatically on every push to `main`.)
 
 **Easiest — just open the gallery from a local copy:**
